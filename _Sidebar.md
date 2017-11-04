@@ -1,0 +1,6 @@
+- [Welcome](https://github.com/ucfsigai/hackpack/wiki/Welcome-to-the-Hackpack-Wiki!-%F0%9F%98%84)
+  - [MOOCs](https://github.com/ucfsigai/hackpack/wiki/MOOCs)
+  - [Novels](https://github.com/ucfsigai/hackpack/wiki/Novels)
+  - [Papers](https://github.com/ucfsigai/hackpack/wiki/Papers)
+  - [Textbooks](https://github.com/ucfsigai/hackpack/wiki/Textbooks)
+  - [Tutorials](https://github.com/ucfsigai/hackpack/wiki/Tutorials)
